@@ -11,6 +11,7 @@ Claude Code plugin marketplace by [mralabs](https://github.com/mralabs).
 # Install plugins you want
 /plugin install devil-review@mralabs
 /plugin install radar@mralabs
+/plugin install lidar@mralabs
 /plugin install commit@mralabs
 /plugin install human-voice@mralabs
 /plugin install launch-qa@mralabs
@@ -52,6 +53,19 @@ Track competitors, upstream tools and dependencies — release tracking for chan
 ```
 
 [Full documentation](https://github.com/mralabs/radar)
+
+### lidar
+
+> *What do your competitors have that you don't?*
+
+Competitive feature gap analysis for a repo, kept as state. You approve the competitor list once; the feature matrix lives in git, with a file or a URL behind every claim. Later runs report which gaps opened, which closed and what could not be verified. Lives in its own repository; this marketplace catalogs it from there.
+
+```bash
+/lidar          # first run: proposes competitors; later: what changed
+/lidar acme.com # add that competitor and analyse it
+```
+
+[Full documentation](https://github.com/mralabs/lidar)
 
 ### commit
 

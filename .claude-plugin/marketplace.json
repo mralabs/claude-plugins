@@ -30,6 +30,18 @@
       }
     },
     {
+      "name": "lidar",
+      "description": "Competitive feature gap analysis that keeps state — approved competitors, a feature matrix checked against your code, and what changed since last time",
+      "version": "0.1.0",
+      "author": {
+        "name": "mralabs"
+      },
+      "source": {
+        "source": "github",
+        "repo": "mralabs/lidar"
+      }
+    },
+    {
       "name": "commit",
       "description": "Conventional commit plugin — delegates message generation to a Haiku subagent for cost-efficient, format-enforced git commits.",
       "version": "0.5.0",
