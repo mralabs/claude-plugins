@@ -61,8 +61,9 @@ Track competitors, upstream tools and dependencies — release tracking for chan
 Competitive feature gap analysis for a repo, kept as state. You approve the competitor list once; the feature matrix lives in git, with a file or a URL behind every claim. Later runs report which gaps opened, which closed and what could not be verified. Lives in its own repository; this marketplace catalogs it from there.
 
 ```bash
-/lidar          # first run: proposes competitors; later: what changed
+/lidar          # first run: proposes competitors, you pick, then gaps both ways and what to add; later: what changed
 /lidar acme.com # compare with that competitor; saved only if you say yes
+/lidar discover # propose competitors you do not track yet; you pick
 ```
 
 [Full documentation](https://github.com/mralabs/lidar)
