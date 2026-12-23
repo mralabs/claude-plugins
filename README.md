@@ -62,7 +62,7 @@ Competitive feature gap analysis for a repo, kept as state. You approve the comp
 
 ```bash
 /lidar          # first run: proposes competitors; later: what changed
-/lidar acme.com # add that competitor and analyse it
+/lidar acme.com # compare with that competitor; saved only if you say yes
 ```
 
 [Full documentation](https://github.com/mralabs/lidar)
